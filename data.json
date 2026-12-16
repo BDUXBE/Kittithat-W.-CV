@@ -50,11 +50,6 @@
       "desc": "Awarded an Academic Excellence Scholarship by the Electricity Generating Authority of Thailand (EGAT)"
     },
     {
-      "year": "2024",
-      "title": "MWIT Volunteer Outreach Program: “Sharing Love and Knowledge Across 6 Regions”",
-      "desc": "Participated in the “MWIT Sharing Love and Knowledge Across 6 Regions” volunteer program, organizing and delivering educational activities for students in Grades 1–6 at Kiw Lom School, Lampang, Thailand."
-    },
-    {
       "desc": "Achieved a score of at least 70% in the Siriraj Medical Quiz Competition (SIMSAT) and received a Certificate of Achievement",
       "title": "SIMSAT",
       "year": "2025"
@@ -145,6 +140,13 @@
       "desc": "Supported and guided a group of three student participants as a Conference Buddy throughout the event",
       "img": "images/04975dedeb0f.jpg",
       "y": 36
+    },
+    {
+      "desc": "Participated in the “MWIT Sharing Love and Knowledge Across 6 Regions” volunteer program, organizing and delivering educational activities for students in Grades 1–6 at Kiw Lom School, Lampang, Thailand.",
+      "role": "Volunteer Educator · 2024",
+      "title": "MWIT Volunteer Outreach Program: “Sharing Love and Knowledge Across 6 Regions”",
+      "img": "images/4ef43b38c042.jpg",
+      "fit": "cover"
     },
     {
       "title": "Blue Cheerleader",
