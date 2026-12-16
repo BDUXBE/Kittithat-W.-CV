@@ -28,12 +28,14 @@
     {
       "title": "Anti-Amyloid-β Drug Candidate Prediction",
       "tags": "Machine Learning, Drug Discovery",
-      "desc": "An ML model that predicts compounds likely to act against amyloid-beta aggregation."
+      "desc": "An ML model that predicts compounds likely to act against amyloid-beta aggregation.",
+      "img": "images/9b90ff8933dc.jpg"
     },
     {
       "title": "Rubberwood Biochar–TiO₂ Photocatalyst",
       "tags": "Green Chemistry, Photocatalysis",
-      "desc": "A biochar-supported TiO₂ photocatalyst for removing dye from wastewater."
+      "desc": "A biochar-supported TiO₂ photocatalyst for removing dye from wastewater.",
+      "img": ""
     }
   ],
   "timeline": [
