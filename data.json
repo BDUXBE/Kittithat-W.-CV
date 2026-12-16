@@ -1,9 +1,9 @@
 {
   "brand": "Kittithat W. CV",
   "eyebrow": "Class of 2027 · Mahidol Wittayanusorn School",
-  "name": "Kittithat “Otto” Wihakhaphiron",
+  "name": "Kittithat Wihakhaphiron",
   "headline": "Final-year high school student in Thailand, building machine-learning tools for drug discovery and applying to competitive STEM programs in Thailand and Taiwan.",
-  "bio": "",
+  "bio": "Passionate Learner | Emerging Leader | Collaborative Thinker",
   "photo": "images/profile.jpg",
   "pfit": "contain",
   "stats": [
@@ -125,7 +125,8 @@
       "desc": "Served as the Basketball Team Captain for Class 10 in the inter-class basketball competition",
       "img": "images/6558ff572109.jpg",
       "y": 43
-    }
+    },
+    {}
   ],
   "order": [
     {
