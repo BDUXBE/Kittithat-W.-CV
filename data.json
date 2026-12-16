@@ -130,6 +130,12 @@
       "y": 43
     },
     {
+      "title": "Blue Cheerleader",
+      "role": "Cheerleader · 2024",
+      "desc": "Performed as a Blue House Cheerleader at the School's Annual Sports Day",
+      "img": "images/01f60e1083b6.jpg"
+    },
+    {
       "img": "images/09b9ebf424fb.jpg",
       "y": 34,
       "title": "Stage Actor",
@@ -143,6 +149,11 @@
       "img": "images/7493e378d079.jpg",
       "y": 0,
       "fit": "cover"
+    },
+    {
+      "title": "Drummer",
+      "role": "Drummer · 2024-2026",
+      "desc": "Performed Live as a Drummer in a Student-Formed Band at School Events"
     }
   ],
   "order": [
