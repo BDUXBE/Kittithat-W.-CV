@@ -47,18 +47,15 @@
   ],
   "skills": [
     {
-      "name": "Python",
+      "name": "HTML",
       "hl": true
     },
     {
-      "name": "Machine Learning",
+      "name": "CSS",
       "hl": true
     },
     {
-      "name": "Computational Chemistry"
-    },
-    {
-      "name": "Data Analysis"
+      "name": "Python"
     }
   ],
   "interests": [
