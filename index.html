@@ -374,7 +374,7 @@ var CFG={owner:'',repo:'',branch:'main'},TOK='';
 (function(){var m=location.hostname.match(/^([^.]+)\.github\.io$/);if(m){CFG.owner=m[1];var p=location.pathname.split('/')[1];CFG.repo=(!p||/\.html?$/.test(p))?m[1]+'.github.io':p}})();
 function norm(d){var o=JSON.parse(JSON.stringify(DEF));for(var k in d)o[k]=d[k];['stats','projects','timeline','skills','interests','contacts','leadership','order'].forEach(function(k){if(!Array.isArray(o[k]))o[k]=JSON.parse(JSON.stringify(DEF[k]))});return o}
 function gh(path,o){o=o||{};o.headers=Object.assign({'Authorization':'Bearer '+TOK,'Accept':'application/vnd.github+json'},o.headers||{});
-return fetch('https://api.github.com'+path,o).then(function(r){return r.text().then(function(t){var j=null;try{j=JSON.parse(t)}catch(e){}if(!r.ok){var er=new Error((j&&j.message)||('GitHub error '+r.status));er.status=r.status;throw er}return j})})}
+o.cache='no-store';return fetch('https://api.github.com'+path,o).then(function(r){return r.text().then(function(t){var j=null;try{j=JSON.parse(t)}catch(e){}if(!r.ok){var er=new Error((j&&j.message)||('GitHub error '+r.status));er.status=r.status;throw er}return j})})}
 function sha(b64){var bin=atob(b64),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return crypto.subtle.digest('SHA-256',u).then(function(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return ('0'+x.toString(16)).slice(-2)}).join('').slice(0,12)})}
 function enter(){document.body.classList.add('in');$('who').textContent='Signed in as @'+CFG.owner+'. Publishing to '+CFG.owner+'/'+CFG.repo+'.';renderSite();render()}
 function clearAuth(){try{localStorage.removeItem('cv-auth');sessionStorage.removeItem('cv-auth')}catch(e){}}
