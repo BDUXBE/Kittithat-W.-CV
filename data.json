@@ -1,0 +1,132 @@
+{
+  "brand": "Kittithat W. CV",
+  "eyebrow": "Class of 2027 · Mahidol Wittayanusorn School",
+  "name": "Kittithat “Otto” Wihakhaphiron",
+  "headline": "Final-year high school student in Thailand, building machine-learning tools for drug discovery and applying to competitive STEM programs in Thailand and Taiwan.",
+  "bio": "",
+  "photo": "images/profile.jpg",
+  "pfit": "contain",
+  "stats": [
+    {
+      "value": "2",
+      "label": "Research projects"
+    },
+    {
+      "value": "MWIT",
+      "label": "Science-focused school"
+    },
+    {
+      "value": "",
+      "label": "GPA"
+    },
+    {
+      "value": "",
+      "label": "IELTS"
+    },
+    {
+      "value": "",
+      "label": "Awards"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Anti-Amyloid-β Drug Candidate Prediction",
+      "tags": "Machine Learning, Drug Discovery",
+      "desc": "An ML model that predicts compounds likely to act against amyloid-beta aggregation."
+    },
+    {
+      "title": "Rubberwood Biochar–TiO₂ Photocatalyst",
+      "tags": "Green Chemistry, Photocatalysis",
+      "desc": "A biochar-supported TiO₂ photocatalyst for removing dye from wastewater."
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2021 – 2027",
+      "title": "Mahidol Wittayanusorn School (MWIT)",
+      "desc": "Salaya, Nakhon Pathom · Mathayom 6 (final year)"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "hl": true
+    },
+    {
+      "name": "Machine Learning",
+      "hl": true
+    },
+    {
+      "name": "Computational Chemistry"
+    },
+    {
+      "name": "Data Analysis"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Basketball",
+      "hl": true
+    },
+    {
+      "name": "Gym training"
+    },
+    {
+      "name": "Learning Korean"
+    }
+  ],
+  "contacts": [
+    {
+      "label": "Email",
+      "url": "",
+      "hl": true
+    },
+    {
+      "label": "GitHub",
+      "url": ""
+    },
+    {
+      "label": "LinkedIn",
+      "url": ""
+    }
+  ],
+  "leadership": [
+    {
+      "title": "Add a leadership role or activity",
+      "role": "Role · Year",
+      "desc": "Describe what you led and what changed because of it."
+    }
+  ],
+  "order": [
+    {
+      "id": "projects",
+      "name": "Projects"
+    },
+    {
+      "id": "education",
+      "name": "Education & Achievements"
+    },
+    {
+      "id": "leadership",
+      "name": "Leadership & Activities"
+    },
+    {
+      "id": "skills",
+      "name": "Skills & Interests"
+    },
+    {
+      "id": "contact",
+      "name": "Contact"
+    }
+  ],
+  "lT": "Leadership & Activities",
+  "lS": "Clubs, teams and projects where I took initiative.",
+  "pT": "Projects",
+  "pS": "Where machine learning meets chemistry.",
+  "eT": "Education & Achievements",
+  "eS": "Timeline",
+  "kT": "Skills & Interests",
+  "kS": "What I work with, and what keeps me going.",
+  "cT": "Contact",
+  "cS": "Open to interviews and university admission inquiries."
+}
