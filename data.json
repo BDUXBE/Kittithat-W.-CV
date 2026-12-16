@@ -1,7 +1,7 @@
 {
   "brand": "Kittithat W. CV",
   "eyebrow": "Class of 2027 · Mahidol Wittayanusorn School",
-  "name": "Kittithat Wihakhaphiron",
+  "name": "Kittithat Wihakhaphirom",
   "headline": "Passionate Learner | Emerging Leader | Collaborative Thinker",
   "bio": "",
   "photo": "images/profile.jpg",
@@ -215,5 +215,6 @@
   "kT": "Skills & Interests",
   "kS": "What I work with, and what keeps me going.",
   "cT": "Contact",
-  "cS": "Click to navigate to the destination"
+  "cS": "Click to navigate to the destination",
+  "pz": 1
 }
