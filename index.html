@@ -115,6 +115,11 @@ body.in .login{display:none}
 .login .fld{text-align:left;margin-top:14px}
 .login .note ol{margin:6px 0 8px 18px;padding:0}
 .login .note a{color:var(--accent)}
+.help{margin-top:18px;text-align:left;font-size:13px;color:var(--muted)}
+.help summary{cursor:pointer;text-align:center;color:var(--accent);font-weight:500}
+.help ol{margin:10px 0 6px 18px;padding:0}
+.help a{color:var(--accent)}
+.help p{margin:6px 0 0;font-size:13px}
 .oauth:disabled{opacity:.6;cursor:wait}
 .fr{overflow:hidden;position:relative;background:var(--bg)}
 .fr img{width:100%;height:100%;display:block}
@@ -139,6 +144,9 @@ body.in .login{display:none}
 #lb img{max-width:94vw;max-height:88vh;object-fit:contain;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5);cursor:default}
 #lb-x{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:16px;width:42px;height:42px;border-radius:50%;border:none;background:rgba(255,255,255,.16);color:#fff;font-size:20px;cursor:pointer}
 .cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.lcard{display:flex;flex-direction:column}
+.clink{margin-top:auto;padding-top:14px;font-weight:600;font-size:14px;color:var(--accent);text-decoration:none;align-self:flex-start}
+.clink:hover{text-decoration:underline}
 .lfr{width:100%;aspect-ratio:16/10;border-radius:14px;margin-bottom:14px;border:1px solid var(--line)}
 @media(max-width:1000px){.cards3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.tl.hasimg{grid-template-columns:1fr;gap:12px}}
@@ -201,7 +209,7 @@ body.in .login{display:none}
 <div id="admin"><div class="wrap">
   <div class="login">
     <h2>Owner login</h2>
-    <p>Visitors never sign in. Only the owner of this GitHub repository can edit.</p>
+    <p>Only the site owner can edit.</p>
     <div id="manual" style="display:none">
       <label class="fld"><span>GitHub username</span><input id="m-owner" autocomplete="off"></label>
       <label class="fld"><span>Repository name</span><input id="m-repo" autocomplete="off"></label>
@@ -209,14 +217,14 @@ body.in .login{display:none}
     <label class="fld"><span>GitHub access token</span><input id="tok" name="gh-token" type="password" placeholder="github_pat_..." autocomplete="off"></label>
     <label class="rem"><input type="checkbox" id="rem"> Remember me on this device</label>
     <button class="oauth" id="login-btn">Sign in</button>
-    <div class="note"><b>First time?</b>
+    <details class="help"><summary>How do I get a token?</summary>
       <ol>
         <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub token settings</a>.</li>
         <li>Repository access: only this repository.</li>
         <li>Permissions: Contents, Read and write.</li>
         <li>Generate the token and paste it above.</li>
       </ol>
-      Only a token owned by the repository owner is accepted.</div>
+      <p>Only a token owned by the repository owner is accepted.</p></details>
     <p style="margin-top:18px"><a href="#about">&larr; Back to site</a></p>
   </div>
   <div id="editor">
@@ -280,7 +288,9 @@ if(href){a.href=href;if(href.indexOf('https://')===0){a.target='_blank';a.rel='n
 cbx.appendChild(a)});
 $('t-projects').textContent=S.pT;$('s-projects').textContent=S.pS;$('t-education').textContent=S.eT;$('s-education').textContent=S.eS;$('t-skills').textContent=S.kT;$('s-skills').textContent=S.kS;$('t-contact').textContent=S.cT;$('s-contact').textContent=S.cS;
 $('t-leadership').textContent=S.lT;$('s-leadership').textContent=S.lS;
-var ld=$('lead');ld.textContent='';S.leadership.forEach(function(x){var c=mk('div','card lcard');if(x.img)c.appendChild(fr(x.img,x.title,'lfr',x,'','cover'));if(x.role)c.appendChild(mk('span','tag',x.role));c.appendChild(mk('h3',null,x.title||'Untitled'));c.appendChild(mk('p',null,x.desc||''));ld.appendChild(c)});
+var ld=$('lead');ld.textContent='';S.leadership.forEach(function(x){var c=mk('div','card lcard');if(x.img)c.appendChild(fr(x.img,x.title,'lfr',x,'','cover'));if(x.role)c.appendChild(mk('span','tag',x.role));c.appendChild(mk('h3',null,x.title||'Untitled'));c.appendChild(mk('p',null,x.desc||''));
+var lv=(x.link||'').trim();if(lv){if(!/^https?:\/\//i.test(lv))lv='https://'+lv;if(/^https?:\/\/[^\s]+\.[^\s]+$/i.test(lv)){var la=mk('a','clink',(x.linkLabel||'').trim()||'View link');la.href=lv;la.target='_blank';la.rel='noopener noreferrer';la.appendChild(mk('span',null,' \u2197'));c.appendChild(la)}}
+ld.appendChild(c)});
 $('leadership').style.display=S.leadership.length?'':'none';
 var secs=$('secs');S.order.forEach(function(o){var s=$(o.id);if(s)secs.appendChild(s)});
 var th=$('theme');S.order.forEach(function(o){var a=$('n-'+o.id);if(a)th.parentNode.insertBefore(a,th)});
@@ -293,7 +303,7 @@ var D={Profile:{f:[['brand','Top-left title'],['eyebrow','Line above the name'],
 Stats:{key:'stats',label:'Stat',hint:'The boxes under your photo: GPA, IELTS, awards, anything. Drag the ⠿ handle or use the arrows to reorder.',f:[['value','Value (e.g. 3.95, 7.5, 4)'],['label','Label (e.g. GPA, IELTS overall)']]},
 Projects:{key:'projects',label:'Project',img:1,ratio:'1/1',f:[['title','Title'],['tags','Tags','tags'],['desc','Description',1]]},
 Timeline:{key:'timeline',label:'Entry',img:1,ratio:'4/3',def:'contain',f:[['year','Year'],['title','Title'],['desc','Description',1]]},
-Leadership:{key:'leadership',label:'Activity',img:1,ratio:'16/10',hint:'Shown as cards, up to three per row. The image is optional. Drag the ⠿ handle or use the arrows to reorder.',f:[['title','Title'],['role','Role / year'],['desc','Description',1]]},
+Leadership:{key:'leadership',label:'Activity',img:1,ratio:'16/10',hint:'Shown as cards, up to three per row. The image is optional. Drag the ⠿ handle or use the arrows to reorder.',f:[['title','Title'],['role','Role / year'],['desc','Description',1],['link','Link (optional, e.g. https://...)'],['linkLabel','Link button text (optional)']]},
 Skills:{key:'skills',label:'Skill',star:1,hint:'Tap the star to highlight a skill (shown in color on the site). Drag the ⠿ handle or use the arrows to reorder.',f:[['name','Skill']]},
 Interests:{key:'interests',label:'Interest',star:1,hint:'Tap the star to highlight an interest. Drag the ⠿ handle or use the arrows to reorder.',f:[['name','Interest']]},
 Contact:{key:'contacts',label:'Contact',star:1,hint:'Add any link: an email address, GitHub, LinkedIn, Instagram. Links start with https://. A starred contact is a solid button on the site.',f:[['label','Name (e.g. Email)'],['url','Link or email address']]},
