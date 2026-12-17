@@ -8,16 +8,16 @@
   "pfit": "contain",
   "stats": [
     {
-      "value": "2",
-      "label": "Research projects"
+      "value": "MWIT",
+      "label": "Top-tier science school"
     },
     {
       "value": "1",
       "label": "Personal projects"
     },
     {
-      "value": "MWIT",
-      "label": "Top-tier science school"
+      "value": "2",
+      "label": "Research projects"
     },
     {
       "value": "3.61",
