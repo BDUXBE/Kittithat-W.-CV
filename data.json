@@ -32,14 +32,14 @@
     {
       "title": "Anti-Amyloid-β Drug Candidate Prediction",
       "tags": "Machine Learning, Drug Discovery",
-      "desc": "Developed a stacking ensemble machine learning model integrating molecular simulation, chemical descriptors, and graph-based learning to predict the therapeutic potential of anti-amyloid-beta compounds under limited experimental data, achieving an R² of 0.739.",
+      "desc": "Predicting the Therapeutic Potential of Anti-Amyloid Beta Compounds Using Molecular Simulation\nand Machine Learning with Limited Experimental Data:\n\nDeveloped a stacking ensemble machine learning model integrating molecular simulation, chemical descriptors, and graph-based learning to predict the therapeutic potential of anti-amyloid-beta compounds under limited experimental data, achieving an R² of 0.739.",
       "img": "images/9b90ff8933dc.jpg"
     },
     {
       "title": "Rubberwood Biochar–TiO₂ Photocatalyst",
       "tags": "Green Chemistry, Photocatalysis",
-      "desc": "A biochar-supported TiO₂ photocatalyst for removing dye from wastewater.",
-      "img": ""
+      "desc": "Green Photocatalyst from Rubberwood Biochar-TiO2 for Wastewater Purification:\n\nA biochar-supported TiO₂ photocatalyst for removing dye from wastewater.",
+      "img": "images/ab3d72a7cf24.jpg"
     }
   ],
   "timeline": [
