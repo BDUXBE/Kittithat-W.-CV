@@ -158,6 +158,13 @@
       "fit": "cover"
     },
     {
+      "title": "StudyQuest – Gamified Learning Platform",
+      "role": "Web Developer & Project Creator · 2026",
+      "desc": "Developed a web-based educational platform that combines interactive learning activities with game-based elements, allowing students to review academic content in an engaging and enjoyable way",
+      "link": "https://sudyod-1937c.web.app/?utm_source=chatgpt.com",
+      "linkLabel": "Visit My Website"
+    },
+    {
       "title": "Blue Cheerleader",
       "role": "Cheerleader · 2024",
       "desc": "Performed as a Blue House Cheerleader at the School's Annual Sports Day",
@@ -176,19 +183,14 @@
       "title": "Short Film Actor",
       "img": "images/7493e378d079.jpg",
       "y": 0,
-      "fit": "cover"
+      "fit": "cover",
+      "link": "https://youtu.be/sWclR8Odw1w?si=BUWHzf0ENJhtUX-o",
+      "linkLabel": "Watch My Performance"
     },
     {
       "title": "Drummer",
       "role": "Drummer · 2024-2026",
       "desc": "Performed Live as a Drummer in a Student-Formed Band at School Events"
-    },
-    {
-      "title": "StudyQuest – Gamified Learning Platform",
-      "role": "Web Developer & Project Creator · 2026",
-      "desc": "Developed a web-based educational platform that combines interactive learning activities with game-based elements, allowing students to review academic content in an engaging and enjoyable way",
-      "link": "https://sudyod-1937c.web.app/?utm_source=chatgpt.com",
-      "linkLabel": "hello"
     }
   ],
   "order": [
